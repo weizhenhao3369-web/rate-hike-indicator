@@ -1,0 +1,6 @@
+# 指数データは有料データ由来のため公開しない（data/README.md を参照）
+data/szci_close.csv
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
